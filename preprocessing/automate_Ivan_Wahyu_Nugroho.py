@@ -5,21 +5,6 @@ from typing import Tuple, Dict
 
 
 def remove_outliers(df: pd.DataFrame, columns: list) -> pd.DataFrame:
-    """
-    Remove outliers from specified numerical columns using IQR method.
-    
-    Parameters:
-    -----------
-    df : pd.DataFrame
-        Input DataFrame
-    columns : list
-        List of numerical column names to check for outliers
-    
-    Returns:
-    --------
-    pd.DataFrame
-        DataFrame with outliers removed
-    """
     df_clean = df.copy()
     mask = pd.Series([True] * len(df_clean), index=df_clean.index)
     
@@ -34,7 +19,6 @@ def remove_outliers(df: pd.DataFrame, columns: list) -> pd.DataFrame:
         mask &= (df_clean[col] >= lower_bound) & (df_clean[col] <= upper_bound)
     
     return df_clean[mask]
-
 
 def automatic_preprocessing(df: pd.DataFrame) -> Tuple[pd.DataFrame, Dict[str, LabelEncoder], Dict[str, StandardScaler]]:
     df = df.copy()

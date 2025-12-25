@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/198751992975108741/83b4a4c8d868496d9fde36e57acf0884/artifacts
+end_time: 1766507780534
+entry_point_name: ''
+experiment_id: '198751992975108741'
+lifecycle_stage: active
+run_id: 83b4a4c8d868496d9fde36e57acf0884
+run_name: Linear_Regression_Model_Tuned
+run_uuid: 83b4a4c8d868496d9fde36e57acf0884
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1766507464122
+status: 3
+tags: []
+user_id: ivanugros

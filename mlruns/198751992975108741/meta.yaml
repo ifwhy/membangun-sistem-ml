@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/198751992975108741
+creation_time: 1766504817323
+experiment_id: '198751992975108741'
+last_update_time: 1766504817323
+lifecycle_stage: active
+name: Cancer_Severity_Score_Prediction
